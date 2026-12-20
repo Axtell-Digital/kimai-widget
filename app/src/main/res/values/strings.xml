@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Timesheet for Kimai</string>
+    <string name="widget_name">Timesheet</string>
+    <string name="widget_description">Running timer with stop, this week\'s hours per project, quick start.</string>
+    <string name="preview_project">Website · Design</string>
+    <string name="preview_week">12:30 this week</string>
+</resources>

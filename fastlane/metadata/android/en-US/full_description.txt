@@ -1,0 +1,27 @@
+<p>A home-screen widget and small companion app for <b>Kimai</b>, the open-source time tracker. It works with any Kimai 2 server you can reach, self-hosted or cloud.</p>
+
+<p><b>The widget</b></p>
+<ul>
+<li>The running timer, ticking live, with a stop button</li>
+<li>This week's total and hours per project as bars</li>
+<li>Start again on a recent project and activity with one tap, or pick any project and activity</li>
+<li>Resizable: small, wide, medium and large layouts; light and dark</li>
+<li>Refreshes every 30 minutes and right after every start or stop</li>
+</ul>
+
+<p><b>The app</b></p>
+<ul>
+<li>Start and stop timers, this week's hours, recent entries</li>
+<li>Settings: server address, API token, test connection, the day your week starts</li>
+<li>Works offline with the last data it saw and says so; tells you plainly when the token has expired or the server has a problem</li>
+</ul>
+
+<p><b>Privacy</b></p>
+<ul>
+<li>Talks only to the Kimai server you enter. No analytics, no ads, no Google services.</li>
+<li>Your API token is encrypted with a key kept in the phone's Android Keystore and never backed up.</li>
+</ul>
+
+<p>Create an API token in Kimai under your profile, "API access". Needs Kimai 2.x with API tokens (bearer authentication).</p>
+
+<p>This is not an official Kimai app and is not affiliated with the Kimai project. Kimai is a trademark of its owner. Made by Axtell.dev, Apache-2.0 licensed.</p>

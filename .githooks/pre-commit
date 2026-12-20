@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Pre-commit: secret scan (gitleaks) and private-data checks on the staged tree.
+# Enable once per clone:  git config core.hooksPath .githooks
+exec "$(git rev-parse --show-toplevel)/scripts/check-private.sh"

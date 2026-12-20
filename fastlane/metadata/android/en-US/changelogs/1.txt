@@ -1,0 +1,1 @@
+* First release: widget with live timer, stop and quick start, week per project; app with settings, recent entries, start/stop.

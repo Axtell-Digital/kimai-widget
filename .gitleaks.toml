@@ -1,0 +1,22 @@
+# gitleaks config: the default rules plus a few for this project.
+# Used by .githooks/pre-commit, scripts/check-private.sh and .github/workflows/gitleaks.yml.
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "kimai-api-token-assignment"
+description = "A Kimai API token or bearer value written into code or config"
+regex = '''(?i)(api[_-]?token|bearer)\s*[:=]\s*["'][A-Za-z0-9._\-]{16,}["']'''
+keywords = ["token", "bearer"]
+
+[[rules]]
+id = "android-signing-password"
+description = "A signing password written into a Gradle or properties file"
+regex = '''(?i)(storePassword|keyPassword|KW_KEYSTORE_PASSWORD|KW_KEY_PASSWORD)\s*[:=]\s*["']?[^"'\s$({][^"'\s]{3,}'''
+keywords = ["password"]
+
+# Reading signing values from the environment is the intended pattern.
+[[rules.allowlists]]
+regexTarget = "line"
+regexes = ['''System\.getenv\(''']

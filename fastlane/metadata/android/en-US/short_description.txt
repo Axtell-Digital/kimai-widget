@@ -1,0 +1,1 @@
+Home-screen widget for Kimai: live timer, stop/start, this week per project.

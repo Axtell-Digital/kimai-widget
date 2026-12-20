@@ -1,0 +1,36 @@
+# Build outputs and caches
+build/
+.gradle/
+.kotlin/
+.cache/
+captures/
+*.apk
+*.aab
+*.apks
+*.idsig
+output-metadata.json
+
+# Local machine config
+local.properties
+.idea/
+*.iml
+.DS_Store
+
+# Signing material: never in git. Signing reads environment variables only.
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.der
+keystore.properties
+signing.properties
+signing.env
+signing/
+release-signing/
+*.env
+.env*
+
+# Secret scanning reports
+gitleaks-report*.json
