@@ -23,6 +23,13 @@ cloud.
 - offline it shows the last data and says how old it is; an expired token, a server error or a
   wrong address each get a plain message
 
+## Install
+
+The app is distributed through [F-Droid](https://f-droid.org/), which builds it from this
+source and signs it with F-Droid's own key. GitHub releases carry source only, never an APK, so
+only one signed build of the app exists. Until the F-Droid listing is live, build it yourself
+(see [Building](#building)).
+
 ## Setup
 
 1. In Kimai, open your profile (top right) > **API access** and create a token.

@@ -78,20 +78,23 @@ Run through this before every push and every release tag. Anything that fails bl
   network services (Kimai is free software and the user picks the server).
 - F-Droid builds from source with its own key unless the metadata asks for reproducible builds
   against our signed APK (`Binaries:` plus `AllowedAPKSigningKeys:` in the fdroiddata recipe).
-- Draft recipe for `fdroiddata/metadata/dev.axtell.kimaiwidget.yml` (fill in the repo URL and
-  the tag's commit):
+- **Signing decision: F-Droid signs.** The recipe has no `Binaries:` or
+  `AllowedAPKSigningKeys:`, so F-Droid builds and signs with its own key. GitHub releases carry
+  source only: never attach a signed APK to a release, so only one signature for the app exists
+  in the wild.
+- Draft recipe for `fdroiddata/metadata/dev.axtell.kimaiwidget.yml` (check the tag's commit):
 
   ```yaml
   Categories:
     - Time
   License: Apache-2.0
-  SourceCode: https://github.com/<owner>/<repo>
-  IssueTracker: https://github.com/<owner>/<repo>/issues
+  SourceCode: https://github.com/Axtell-Digital/kimai-widget
+  IssueTracker: https://github.com/Axtell-Digital/kimai-widget/issues
 
   AutoName: Timesheet Widget for Kimai
 
   RepoType: git
-  Repo: https://github.com/<owner>/<repo>.git
+  Repo: https://github.com/Axtell-Digital/kimai-widget.git
 
   Builds:
     - versionName: 0.1.0
